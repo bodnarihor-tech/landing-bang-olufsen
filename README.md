@@ -87,3 +87,4 @@ beosound-a5-*.jpeg	2,051.56 kB	Збірка Vite
 Основний JS (index-*.js)	2.79 kB (1.15 kB gzip)	Бандл Vite
 Сторінка (index.html)	7.10 kB (2.05 kB gzip)	Рендер Pug + обробка Vite
 ```
+<img width="1906" height="1062" alt="image" src="https://github.com/user-attachments/assets/be2e4cda-9bdc-4f9c-9fb2-5ef4c5bd5204" />
