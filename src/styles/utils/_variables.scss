@@ -1,0 +1,46 @@
+@use 'sass:math';
+
+$colors: (
+  'accent': #f95858,
+  'accent-hover': #e44646,
+  'teal': #2cd5c4,
+  'text-dark': #3a3a3c,
+  'text': #666a6e,
+  'muted': #9aa0a6,
+  'bg-light': #f0f3f4,
+  'border': #e1e5e8,
+  'footer': #2a2a2d,
+  'white': #fff,
+);
+$color-accent: #f95858;
+$color-accent-hover: #e44646;
+$color-teal: #2cd5c4;
+$color-text-dark: #3a3a3c;
+$color-text: #666a6e;
+$color-muted: #9aa0a6;
+$color-bg-light: #f0f3f4;
+$color-border: #e1e5e8;
+$color-footer: #2a2a2d;
+$color-overlay: rgb(30 32 36 / 82%);
+$color-white: #fff;
+$font-oswald: 'Oswald', sans-serif;
+$font-opensans: 'Open Sans', sans-serif;
+$font-dancing: 'Dancing Script', cursive;
+$section-gap-mobile: 56px;
+$section-gap-tablet: 72px;
+$section-gap-desktop: 90px;
+$container-px-mobile: 20px;
+$container-px-tablet: 40px;
+$container-px-desktop: 90px;
+$container-max: 1100px;
+$header-height-mobile: 64px;
+$header-height-tablet: 76px;
+$radius-round: 50%;
+$breakpoints: (
+  md: 768px,
+  lg: 1280px,
+);
+
+@function rem($px) {
+  @return math.div($px, 16px) * 1rem;
+}

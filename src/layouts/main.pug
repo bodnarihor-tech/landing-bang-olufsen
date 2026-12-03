@@ -1,0 +1,11 @@
+include ../mixins/mixins
+
+doctype html
+html(lang='en')
+  include ../includes/head
+  body#top
+    input#nav-toggle.nav-toggle(type='checkbox' aria-hidden='true')
+    main
+      block content
+    script(type='module' src='/src/styles/main.scss')
+    block extraScripts
