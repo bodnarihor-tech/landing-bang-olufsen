@@ -1,46 +1,47 @@
-@use 'sass:math';
+// Breakpoints
+$bp-tablet: 744px;
+$bp-desktop: 1260px;
 
-$colors: (
-  'accent': #f95858,
-  'accent-hover': #e44646,
-  'teal': #2cd5c4,
-  'text-dark': #3a3a3c,
-  'text': #666a6e,
-  'muted': #9aa0a6,
-  'bg-light': #f0f3f4,
-  'border': #e1e5e8,
-  'footer': #2a2a2d,
-  'white': #fff,
-);
-$color-accent: #f95858;
-$color-accent-hover: #e44646;
-$color-teal: #2cd5c4;
-$color-text-dark: #3a3a3c;
-$color-text: #666a6e;
-$color-muted: #9aa0a6;
-$color-bg-light: #f0f3f4;
-$color-border: #e1e5e8;
-$color-footer: #2a2a2d;
-$color-overlay: rgb(30 32 36 / 82%);
-$color-white: #fff;
-$font-oswald: 'Oswald', sans-serif;
-$font-opensans: 'Open Sans', sans-serif;
-$font-dancing: 'Dancing Script', cursive;
-$section-gap-mobile: 56px;
-$section-gap-tablet: 72px;
-$section-gap-desktop: 90px;
-$container-px-mobile: 20px;
-$container-px-tablet: 40px;
-$container-px-desktop: 90px;
-$container-max: 1100px;
+// Grid
+$cols-mobile: 2;
+$cols-tablet: 6;
+$cols-desktop: 12;
+$gap-mobile: 20px;
+$gap-desktop: 24px;
+$gutter-mobile: 20px;
+$gutter-tablet: 72px;
+$gutter-desktop: 120px;
+$container-max-width: 1260px;
 $header-height-mobile: 64px;
-$header-height-tablet: 76px;
-$radius-round: 50%;
-$breakpoints: (
-  md: 768px,
-  lg: 1280px,
-);
 
-@function rem($px) {
-  @return math.div($px, 16px) * 1rem;
-}
+// Colors
+$color-bg-page: #fff;
+$color-bg-about: #f9f6f0;
+$color-bg-surface: #f2f2f2;
+$color-bg-dark: #1b2129;
+$color-text-primary: #1b2129;
+$color-text-muted: #7e7e83;
+$color-text-inverse: #fff;
+$color-accent-primary: #f98921;
+$color-accent-primary-hover: #2f353d;
+$color-accent-primary-active: #11151a;
+
+// Typography
+$font-family-base: 'Manrope', sans-serif;
+$font-size-h1: 48px;
+$font-size-h2: 48px;
+$font-size-h3: 24px;
+$font-size-body: 16px;
+$font-size-input: 14px;
+$line-height-h2: 48px;
+$line-height-h3: 1.4;
+$line-height-body: 1.4;
+$line-height-input: 1.4;
+$letter-spacing-tight: 0;
+$letter-spacing-body: 0.15px;
+
+// Radii & Controls
+$radius-card: 4px;
+$radius-control: 8px;
+$button-height: 56px;
+$button-px: 48px;

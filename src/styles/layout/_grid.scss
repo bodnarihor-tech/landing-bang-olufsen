@@ -2,18 +2,31 @@
 
 .container {
   width: 100%;
-  max-width: $container-max;
-  padding-right: $container-px-mobile;
-  padding-left: $container-px-mobile;
-  margin: 0 auto;
+  max-width: $container-max-width;
+  margin-inline: auto;
+  padding-inline: $gutter-mobile;
 
-  @include mq(md) {
-    padding-right: $container-px-tablet;
-    padding-left: $container-px-tablet;
+  @include on-tablet {
+    padding-inline: $gutter-tablet;
   }
 
-  @include mq(lg) {
-    padding-right: $container-px-desktop;
-    padding-left: $container-px-desktop;
+  @include on-desktop {
+    padding-inline: $gutter-desktop;
+  }
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat($cols-mobile, minmax(0, 1fr));
+  gap: $gap-mobile;
+
+  @include on-tablet {
+    grid-template-columns: repeat($cols-tablet, minmax(0, 1fr));
+    gap: $gap-desktop;
+  }
+
+  @include on-desktop {
+    grid-template-columns: repeat($cols-desktop, minmax(0, 1fr));
+    gap: $gap-desktop;
   }
 }

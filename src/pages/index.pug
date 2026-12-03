@@ -1,3 +1,198 @@
 extends ../layouts/main.pug
 
 block content
+  header.header
+    .container
+      .header__inner
+        a.header__logo(href='#') BANG & OLUFSEN
+        .header__actions
+          a.header__icon-link(
+            href='tel:+12345555555'
+            aria-label='Call Bang & Olufsen'
+          )
+            span.icon.icon--phone(aria-hidden='true')
+          button.header__icon-btn(
+            type='button'
+            aria-label='Open menu'
+            data-menu-open
+          )
+            span.icon.icon--menu(aria-hidden='true')
+
+  aside.menu(data-menu aria-hidden='true')
+    .container
+      .menu__top
+        a.menu__logo(href='#') BANG & OLUFSEN
+        button.menu__close(
+          type='button'
+          aria-label='Close menu'
+          data-menu-close
+        )
+          span.icon.icon--close(aria-hidden='true')
+      nav.menu__nav(aria-label='Main navigation')
+        ul.menu__list
+          li.menu__item
+            a.menu__link(href='#recommended' data-menu-link) Recommended
+          li.menu__item
+            a.menu__link(href='#categories' data-menu-link) Categories
+          li.menu__item
+            a.menu__link(href='#about' data-menu-link) About Us
+          li.menu__item
+            a.menu__link(href='#contacts' data-menu-link) Contact Us
+      .menu__contacts
+        a.menu__phone(href='tel:+12345555555') +1 234 5555-55-55
+        a.menu__action(href='#contacts' data-menu-link) CALL TO ORDER
+
+  main.page__main
+    section.hero
+      .container.hero__container
+        h1.hero__title Your senses.
+          br
+          | Set free.
+
+    section#recommended.section.recommended
+      .container
+        h2.section__title Recommended
+        .grid.recommended__grid
+          article.product-card
+            .product-card__photo
+              img.product-card__img(
+                src='/src/assets/beosound-a5.jpeg'
+                alt='Beosound A5'
+              )
+            h3.product-card__title BEOSOUND A5
+            p.product-card__description
+              | Huge sound anywhere - in the home or outdoors. Beosound A5 is a Wi-Fi and Bluetooth speaker with long-lasting battery and wireless charging built in.
+            p.product-card__price $ 1299.00
+
+          article.product-card
+            .product-card__photo
+              img.product-card__img(
+                src='/src/assets/beoplay-hx.jpeg'
+                alt='Beoplay HX'
+              )
+            h3.product-card__title BEOPLAY HX
+            p.product-card__description
+              | Wireless noise-cancelling headphones. Listen in comfort whether you’re on a call, working from home or taking a moment for yourself.
+            p.product-card__price $ 499.00
+
+          article.product-card
+            .product-card__photo
+              img.product-card__img(
+                src='/src/assets/beosound-theatre.jpeg'
+                alt='Beosound Theatre'
+              )
+            h3.product-card__title BEOSOUND THEATRE
+            p.product-card__description
+              | Four patent-pending acoustic innovations in one sleek soundbar envelop you in sound from every angle. Made to fit any TV, and last for generations.
+            p.product-card__price $ 3199.00
+
+    section#categories.section.categories
+      .container
+        h2.section__title.categories__title Sound. Vision.
+          br
+          | It’s your pick.
+
+        .categories__list
+          .category-group
+            .grid.category-group__grid
+              .category-group__media
+                img.category-group__img(
+                  src='/src/assets/portable-1.jpeg'
+                  alt='Portable speaker 1'
+                )
+              .category-group__media
+                img.category-group__img(
+                  src='/src/assets/portable-2.jpeg'
+                  alt='Portable speaker 2'
+                )
+            h3.category-group__title Portable speakers
+
+          .category-group
+            .grid.category-group__grid
+              .category-group__media
+                img.category-group__img(
+                  src='/src/assets/earphones-1.jpeg'
+                  alt='Earphones 1'
+                )
+              .category-group__media
+                img.category-group__img(
+                  src='/src/assets/earphones-2.jpeg'
+                  alt='Earphones 2'
+                )
+            h3.category-group__title Earphones
+
+          .category-group
+            .grid.category-group__grid
+              .category-group__media
+                img.category-group__img(
+                  src='/src/assets/smart-home-1.jpeg'
+                  alt='Smart Home 1'
+                )
+              .category-group__media
+                img.category-group__img(
+                  src='/src/assets/smart-home-2.jpeg'
+                  alt='Smart Home 2'
+                )
+            h3.category-group__title Smart Home
+
+        .categories__cta
+          a.button.button--primary(href='#categories') View all
+
+    section#about.about
+      .about__banner
+        img.about__banner-img(
+          src='/src/assets/about-banner.jpeg'
+          alt='Bang & Olufsen Beosystem turntable and speaker'
+        )
+      .about__body
+        .container
+          .grid.about__grid
+            h2.section__title.about__title Timeless, for 50 years and counting
+            p.about__text
+              | Bang & Olufsen is expanding its Recreated Classics Program with the launch of Beosystems – a limited edition music system that transcends time by bridging the gap between one of our iconic designs from 1972 and today’s cutting-edge digital technology.
+
+    section#contacts.section.contacts
+      .container
+        h2.section__title Contact us
+        .grid.contacts__grid
+          form.form.contacts__form(action='#' method='post')
+            .form__field
+              input.form__input(
+                type='text'
+                name='name'
+                autocomplete='name'
+                placeholder='Name'
+                required
+              )
+            .form__field
+              input.form__input(
+                type='email'
+                name='email'
+                autocomplete='email'
+                placeholder='Email'
+                required
+              )
+            .form__field
+              textarea.form__textarea(
+                name='message'
+                placeholder='Message'
+                rows='4'
+                required
+              )
+            button.button.button--dark.form__submit(type='submit') Send
+
+          .contacts__info
+            .contacts__item
+              span.contacts__label Phone
+              a.contacts__value(href='tel:+12345555555') +1 234 5555-55-55
+            .contacts__item
+              span.contacts__label Email
+              a.contacts__value(href='mailto:hello@bang-olufsen.com')
+                | hello@bang-olufsen.com
+            .contacts__item
+              span.contacts__label Address
+              p.contacts__value 400 first ave.
+                br
+                | suite 700
+                br
+                | Minneapolis, MN 55401

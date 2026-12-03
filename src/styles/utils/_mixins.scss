@@ -1,26 +1,13 @@
-@use 'sass:map';
 @use 'variables' as *;
 
-:root {
-  @each $name, $value in $colors {
-    --color-#{$name}: #{$value};
-  }
-}
-
-@mixin mq($bp) {
-  @media (min-width: map.get($breakpoints, $bp)) {
+@mixin on-tablet {
+  @media (min-width: $bp-tablet) {
     @content;
   }
 }
 
-@mixin visually-hidden {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  padding: 0;
-  margin: -1px;
-  overflow: hidden;
-  clip-path: inset(50%);
-  white-space: nowrap;
-  border: 0;
+@mixin on-desktop {
+  @media (min-width: $bp-desktop) {
+    @content;
+  }
 }

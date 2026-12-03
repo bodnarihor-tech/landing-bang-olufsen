@@ -1,0 +1,95 @@
+@use '../utils' as *;
+
+.section {
+  padding-top: 96px;
+  padding-bottom: 96px;
+
+  @include on-tablet {
+    padding-top: 120px;
+    padding-bottom: 120px;
+  }
+
+  &__title {
+    margin-bottom: 48px;
+    font-family: $font-family-base;
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 1.1;
+    letter-spacing: $letter-spacing-tight;
+    color: $color-text-primary;
+
+    @include on-tablet {
+      font-size: $font-size-h2;
+      line-height: $line-height-h2;
+    }
+  }
+}
+
+.recommended {
+  &__grid {
+    row-gap: 48px;
+  }
+}
+
+.product-card {
+  grid-column: span 2;
+  display: flex;
+  flex-direction: column;
+
+  @include on-tablet {
+    grid-column: span 3;
+  }
+
+  @include on-desktop {
+    grid-column: span 4;
+  }
+
+  &__photo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    aspect-ratio: 1 / 1;
+    margin-bottom: 24px;
+    overflow: hidden;
+    border-radius: $radius-card;
+    background-color: $color-bg-surface;
+  }
+
+  &__img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  &__title {
+    margin-bottom: 8px;
+    font-family: $font-family-base;
+    font-size: $font-size-body;
+    font-weight: 700;
+    line-height: 1.4;
+    letter-spacing: $letter-spacing-body;
+    text-transform: uppercase;
+    color: $color-text-primary;
+  }
+
+  &__description {
+    margin-bottom: 12px;
+    font-family: $font-family-base;
+    font-size: $font-size-body;
+    font-weight: 400;
+    line-height: $line-height-body;
+    letter-spacing: $letter-spacing-body;
+    color: $color-text-primary;
+  }
+
+  &__price {
+    margin-top: auto;
+    font-family: $font-family-base;
+    font-size: $font-size-body;
+    font-weight: 700;
+    line-height: 1.4;
+    letter-spacing: $letter-spacing-body;
+    color: $color-text-primary;
+  }
+}

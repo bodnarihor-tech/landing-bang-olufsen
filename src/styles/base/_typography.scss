@@ -2,23 +2,22 @@
 
 body {
   padding-top: $header-height-mobile;
-  font-family: $font-opensans;
-  font-size: 14px;
-  line-height: 22px;
-  color: $color-text;
-  background-color: $color-white;
-
-  @include mq(md) {
-    padding-top: $header-height-tablet;
-  }
+  font-family: $font-family-base;
+  font-size: $font-size-body;
+  font-weight: 400;
+  line-height: $line-height-body;
+  letter-spacing: $letter-spacing-body;
+  color: $color-text-primary;
+  background-color: $color-bg-page;
 }
 
-:focus-visible {
-  outline: 2px solid $color-teal;
-  outline-offset: 2px;
-}
-
-.visually-hidden,
-.sr-only {
-  @include visually-hidden;
+h1,
+h2,
+h3,
+h4,
+p,
+ul,
+ol,
+figure {
+  margin: 0;
 }

@@ -1,0 +1,102 @@
+@use '../utils' as *;
+
+.menu {
+  position: fixed;
+  inset: 0;
+  z-index: 20;
+  overflow-y: auto;
+  background-color: $color-bg-page;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition:
+    opacity 0.25s ease,
+    visibility 0.25s ease;
+
+  &--open {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+  }
+
+  &__top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: $header-height-mobile;
+    margin-bottom: 40px;
+  }
+
+  &__logo {
+    font-family: $font-family-base;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 1;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    text-decoration: none;
+    color: $color-text-primary;
+  }
+
+  &__close {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 24px;
+    height: 24px;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: $color-text-primary;
+    cursor: pointer;
+  }
+
+  &__nav {
+    margin-bottom: 40px;
+  }
+
+  &__list {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    padding: 0;
+    list-style: none;
+  }
+
+  &__link {
+    font-family: $font-family-base;
+    font-size: 22px;
+    font-weight: 700;
+    line-height: 1.2;
+    text-decoration: none;
+    color: $color-text-primary;
+
+    &:hover {
+      color: $color-accent-primary;
+    }
+  }
+
+  &__contacts {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  &__phone {
+    font-family: $font-family-base;
+    font-size: 16px;
+    font-weight: 700;
+    text-decoration: none;
+    color: $color-text-primary;
+  }
+
+  &__action {
+    font-family: $font-family-base;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    text-decoration: none;
+    color: $color-text-primary;
+  }
+}

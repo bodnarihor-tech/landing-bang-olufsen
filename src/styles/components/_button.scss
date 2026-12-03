@@ -1,0 +1,48 @@
+@use '../utils' as *;
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: $button-height;
+  padding-inline: $button-px;
+  border: 0;
+  border-radius: $radius-control;
+  font-family: $font-family-base;
+  font-size: $font-size-body;
+  font-weight: 700;
+  line-height: 27px;
+  text-decoration: none;
+  cursor: pointer;
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease,
+    transform 0.15s ease;
+
+  &--primary {
+    background-color: $color-accent-primary;
+    color: $color-text-inverse;
+
+    &:hover {
+      background-color: #e27812;
+    }
+
+    &:active {
+      background-color: #c9680b;
+    }
+  }
+
+  &--dark {
+    width: 100%;
+    background-color: $color-bg-dark;
+    color: $color-text-inverse;
+
+    &:hover {
+      background-color: $color-accent-primary-hover;
+    }
+
+    &:active {
+      background-color: $color-accent-primary-active;
+    }
+  }
+}

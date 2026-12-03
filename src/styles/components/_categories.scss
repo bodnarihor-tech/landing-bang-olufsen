@@ -1,0 +1,74 @@
+@use '../utils' as *;
+
+.categories {
+  &__title {
+    margin-bottom: 56px;
+  }
+
+  &__list {
+    display: flex;
+    flex-direction: column;
+    gap: 56px;
+  }
+
+  &__cta {
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+
+    @include on-desktop {
+      justify-content: flex-start;
+      margin-top: 56px;
+    }
+
+    .button {
+      width: 100%;
+
+      @include on-tablet {
+        width: auto;
+      }
+
+      @include on-desktop {
+        width: 324px;
+      }
+    }
+  }
+}
+
+.category-group {
+  &__grid {
+    margin-bottom: 16px;
+  }
+
+  &__media {
+    grid-column: span 1;
+    aspect-ratio: 1 / 1;
+    overflow: hidden;
+    border-radius: $radius-card;
+    background-color: $color-bg-surface;
+
+    @include on-tablet {
+      grid-column: span 3;
+    }
+
+    @include on-desktop {
+      grid-column: span 6;
+    }
+  }
+
+  &__img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  &__title {
+    font-family: $font-family-base;
+    font-size: $font-size-h3;
+    font-weight: 700;
+    line-height: $line-height-h3;
+    letter-spacing: $letter-spacing-tight;
+    color: $color-text-primary;
+  }
+}
