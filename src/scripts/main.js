@@ -50,7 +50,10 @@ document.querySelectorAll('img').forEach((img) => {
   if (!key) return;
 
   const matchedEntry = Object.entries(assetUrls).find(([filePath]) => {
-    const fileName = filePath.split('/').pop()?.replace(/\.[^.]+$/, '');
+    const fileName = filePath
+      .split('/')
+      .pop()
+      ?.replace(/\.[^.]+$/, '');
     return fileName === key;
   });
 
