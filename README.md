@@ -86,3 +86,4 @@ beosound-a5-*.jpeg	2,051.56 kB	Збірка Vite
 Основний CSS (index-*.css)	9.07 kB (1.92 kB gzip)	Компіляція SCSS + PostCSS
 Основний JS (index-*.js)	2.79 kB (1.15 kB gzip)	Бандл Vite
 Сторінка (index.html)	7.10 kB (2.05 kB gzip)	Рендер Pug + обробка Vite
+```
