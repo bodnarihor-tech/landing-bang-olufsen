@@ -1,3 +1,6 @@
+<img width="341" height="1280" alt="image" src="https://github.com/user-attachments/assets/0adef2b8-a32d-49b8-8fe7-809dd601074a" />
+<img width="142" height="1280" alt="image" src="https://github.com/user-attachments/assets/aa8de9b8-d2dd-4b49-b20e-0f4e630fedca" />
+<img width="87" height="1280" alt="image" src="https://github.com/user-attachments/assets/530556d6-cc10-48ba-b5ea-ecad2c1c7769" />
 # Bang & Olufsen — Landing Page
 
 Лендінг **Bang & Olufsen**, реалізований на базі **Vite**, **Pug** та модульного **SCSS**.
